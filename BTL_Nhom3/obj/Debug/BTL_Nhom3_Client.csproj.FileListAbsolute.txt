@@ -1,0 +1,11 @@
+D:\Lap trinh mang\BTL_Nhom3\BTL_Nhom3\bin\Debug\BTL_Nhom3.exe.config
+D:\Lap trinh mang\BTL_Nhom3\BTL_Nhom3\bin\Debug\BTL_Nhom3.exe
+D:\Lap trinh mang\BTL_Nhom3\BTL_Nhom3\bin\Debug\BTL_Nhom3.pdb
+D:\Lap trinh mang\BTL_Nhom3\BTL_Nhom3\obj\Debug\BTL_Nhom3_Client.csproj.AssemblyReference.cache
+D:\Lap trinh mang\BTL_Nhom3\BTL_Nhom3\obj\Debug\BTL_Nhom3.Client1.resources
+D:\Lap trinh mang\BTL_Nhom3\BTL_Nhom3\obj\Debug\BTL_Nhom3.Properties.Resources.resources
+D:\Lap trinh mang\BTL_Nhom3\BTL_Nhom3\obj\Debug\BTL_Nhom3_Client.csproj.GenerateResource.cache
+D:\Lap trinh mang\BTL_Nhom3\BTL_Nhom3\obj\Debug\BTL_Nhom3_Client.csproj.CoreCompileInputs.cache
+D:\Lap trinh mang\BTL_Nhom3\BTL_Nhom3\obj\Debug\BTL_Nhom3.exe
+D:\Lap trinh mang\BTL_Nhom3\BTL_Nhom3\obj\Debug\BTL_Nhom3.pdb
+D:\Lap trinh mang\BTL_Nhom3\BTL_Nhom3\obj\Debug\BTL_Nhom3.exe.config

@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BTL_Nhom3_Client", "BTL_Nhom3\BTL_Nhom3_Client.csproj", "{CD639F9A-D24C-433B-A474-5909D7CEFEB2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BTL_Nhom3_Server", "BTL_Nhom3_Server\BTL_Nhom3_Server.csproj", "{A94C6DDA-F6D2-4741-8C9F-A6305D434FB0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CD639F9A-D24C-433B-A474-5909D7CEFEB2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CD639F9A-D24C-433B-A474-5909D7CEFEB2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CD639F9A-D24C-433B-A474-5909D7CEFEB2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CD639F9A-D24C-433B-A474-5909D7CEFEB2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A94C6DDA-F6D2-4741-8C9F-A6305D434FB0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A94C6DDA-F6D2-4741-8C9F-A6305D434FB0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A94C6DDA-F6D2-4741-8C9F-A6305D434FB0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A94C6DDA-F6D2-4741-8C9F-A6305D434FB0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2D14886A-8F5E-4F62-B89C-5858C86B3F72}
+	EndGlobalSection
+EndGlobal

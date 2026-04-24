@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "BTL_Nhom3\\BTL_Nhom3_Client.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "BTL_Nhom3_Server\\BTL_Nhom3_Server.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
